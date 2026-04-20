@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Vellore Institute of Technology",
+    "acronym": "VIT",
+    "location": "Vellore, Tamil Nadu, India",
+    "type": "Private Deemed University",
+    "established": 1984,
+    "campus_size_acres": 372,
+    "courses_offered": [
+      "Computer Science Engineering",
+      "Electronics and Communication Engineering",
+      "Mechanical Engineering",
+      "Biotechnology",
+      "Civil Engineering",
+      "Information Technology"
+    ],
+    "fees_per_year_inr": {
+      "tuition_fee": 198000,
+      "hostel_and_mess": 120000,
+      "other_fees": 15000,
+      "total_approx": 333000
+    },
+    "placements": {
+      "highest_package_lpa": 102,
+      "average_package_lpa": 9.2,
+      "placement_percentage": 90,
+      "top_recruiters": [
+        "Microsoft",
+        "Amazon",
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "Cognizant"
+      ]
+    },
+    "facilities": [
+      "AC and Non-AC Hostels",
+      "Central Library",
+      "Sports Complex",
+      "Swimming Pool",
+      "Advanced Tech Labs",
+      "Food Courts"
+    ],
+    "ranking": "NIRF Rank 11 in Engineering (2023)",
+    "description": "Vellore Institute of Technology (VIT) is a prestigious private university known for its extensive infrastructure, competitive placement records in IT and core sectors, and a diverse student community from across India and abroad."
+  },
+  {
+    "name": "NIIT University",
+    "acronym": "NIIT",
+    "location": "Neemrana, Rajasthan, India",
+    "type": "Private University",
+    "established": 2009,
+    "campus_size_acres": 100,
+    "courses_offered": [
+      "Computer Science Engineering",
+      "Electronics and Communication Engineering",
+      "Biotechnology",
+      "Data Science",
+      "Cyber Security",
+      "Business Administration (BBA/MBA)"
+    ],
+    "fees_per_year_inr": {
+      "tuition_fee": 260000,
+      "hostel_and_mess": 130000,
+      "other_fees": 20000,
+      "total_approx": 410000
+    },
+    "placements": {
+      "highest_package_lpa": 29.64,
+      "average_package_lpa": 11.76,
+      "placement_percentage": 100,
+      "top_recruiters": [
+        "IBM",
+        "Cisco",
+        "TCS",
+        "Infosys",
+        "BigBasket",
+        "Ernst & Young"
+      ]
+    },
+    "facilities": [
+      "Green Campus",
+      "AC Hostels",
+      "Library",
+      "Sports Facilities",
+      "Innovation Lab",
+      "Industry-sponsored Labs"
+    ],
+    "ranking": "Recognized well among private industry-linked universities",
+    "description": "NIIT University is an industry-linked institution founded by the founders of NIIT Ltd. It focuses strongly on seamless integration with industry, offering specialized tech programs and achieving high placement rates."
+  },
+  {
+    "name": "SRM Institute of Science and Technology",
+    "acronym": "SRM",
+    "location": "Kattankulathur, Tamil Nadu, India",
+    "type": "Private Deemed University",
+    "established": 1985,
+    "campus_size_acres": 250,
+    "courses_offered": [
+      "Computer Science Engineering",
+      "Artificial Intelligence",
+      "Mechanical Engineering",
+      "Civil Engineering",
+      "Aerospace Engineering"
+    ],
+    "fees_per_year_inr": {
+      "tuition_fee": 250000,
+      "hostel_and_mess": 115000,
+      "other_fees": 10000,
+      "total_approx": 375000
+    },
+    "placements": {
+      "highest_package_lpa": 110,
+      "average_package_lpa": 8.5,
+      "placement_percentage": 85,
+      "top_recruiters": [
+        "Google",
+        "Amazon",
+        "Capgemini",
+        "L&T",
+        "Deloitte"
+      ]
+    },
+    "facilities": [
+      "Large Library",
+      "AC/Non-AC Hostels",
+      "Hospital on Campus",
+      "Auditoriums",
+      "Sports Facilities",
+      "Research Centers"
+    ],
+    "ranking": "NIRF Rank 28 in Engineering (2023)",
+    "description": "SRM Institute of Science and Technology is a major private educational hub in South India. It is known for a massive student intake, wide variety of specializations, and excellent campus life with a captive hospital and numerous sporting arenas."
+  }
+]
