@@ -1,6 +1,10 @@
 langchain
+langchain-core
 langchain-community
 langchain-google-genai
+langchain-huggingface
+sentence-transformers
 faiss-cpu
 streamlit
 python-dotenv
+pydantic
